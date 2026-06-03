@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    font-family: Arial;
+    background-color: rgb(4, 3, 3);
+}
+
+.main-box{
+    padding: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid gray;
+}
+
+.output-box{
+    height: 5vh;
+    width: 33vh;
+    color: white;
+    padding: 10px;
+    border: 1px solid white;
+    margin: 25px 10px;
+    font-size: 20px;
+}
+
+.equal-btn{
+    width: 7vh;
+    height: 7vh;
+    border-radius: 30px;
+    font-size: 25px;
+}
+
+.simple-btn{
+    background-color: rgb(94, 94, 94);
+    color: white;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.special-btn{
+    background-color: orange;
+    color: white;  
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px; 
+}
+
+.clear-btn{
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 17px;
+    border-radius: 19px;
+}

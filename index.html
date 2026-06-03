@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="main-box">
+      <p class="calc-output output-box"></p>
+
+      <button class="simple-btn equal-btn" onclick="updateCalc('7')">7</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('8')">8</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('9')">9</button>
+      <button class="special-btn equal-btn" onclick="updateCalc('/')">/</button>
+      <br />
+
+      <button class="simple-btn equal-btn" onclick="updateCalc('4')">4</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('5')">5</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('6')">6</button>
+      <button class="special-btn equal-btn" onclick="updateCalc('*')">*</button>
+      <br />
+
+      <button class="simple-btn equal-btn" onclick="updateCalc('1')">1</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('2')">2</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('3')">3</button>
+      <button class="special-btn equal-btn" onclick="updateCalc('-')">-</button>
+      <br />
+
+      <button class="simple-btn equal-btn" onclick="updateCalc('0')">0</button>
+      <button class="simple-btn equal-btn" onclick="updateCalc('.')">.</button>
+      <button class="simple-btn equal-btn" onclick="makeEquation()">=</button>
+      <button class="special-btn equal-btn" onclick="updateCalc('+')">+</button>
+
+      <br />
+      <button class="simple-btn clear-btn" onclick="clearCalc()">Clear</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
